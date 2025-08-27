@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pirmam Admin – Dashboard</title>
+
+  <!-- Google Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="https://via.placeholder.com/32" alt="">
+        Pirmam Admin
+      </div>
+      <nav class="nav">
+        <a href="#" class="active"><span class="material-symbols-outlined">space_dashboard</span> Dashboard</a>
+        <a href="#"><span class="material-symbols-outlined">person</span> Client</a>
+        <a href="#"><span class="material-symbols-outlined">point_of_sale</span> Sales</a>
+        <a href="#"><span class="material-symbols-outlined">inventory_2</span> Products</a>
+        <a href="#"><span class="material-symbols-outlined">receipt_long</span> Expenses</a>
+        <a href="#"><span class="material-symbols-outlined">warehouse</span> Inventory</a>
+        <a href="#"><span class="material-symbols-outlined">bar_chart</span> Reports</a>
+        <a href="#"><span class="material-symbols-outlined">settings</span> Settings</a>
+        <a href="#"><span class="material-symbols-outlined">school</span> Tutorials</a>
+      </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Topbar -->
+      <div class="topbar">
+        <div class="spacer"></div>
+        <span class="material-symbols-outlined">notifications</span>
+        <span class="material-symbols-outlined">fullscreen</span>
+        <span class="material-symbols-outlined">grid_view</span>
+      </div>
+
+      <!-- Content -->
+      <div class="content">
+        <!-- Cards -->
+        <div class="cards">
+          <div class="card">
+            <div class="card-header">
+              <span class="material-symbols-outlined">groups</span> Clients
+            </div>
+            <div class="card-value">1427</div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <span class="material-symbols-outlined">sell</span> Sales
+            </div>
+            <div class="card-value">26,890,900 IQD</div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <span class="material-symbols-outlined">credit_card_off</span> Sales Expenses
+            </div>
+            <div class="card-value">0 IQD</div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <span class="material-symbols-outlined">payments</span> All Expenses
+            </div>
+            <div class="card-value">36,201,000 IQD</div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <span class="material-symbols-outlined">person_add</span> Users
+            </div>
+            <div class="card-value">1</div>
+          </div>
+        </div>
+
+       
+
+ <!-- TWO-COLUMN SECTION: left + right (this is the part you wanted) -->
+      <section class="tables-2col">
+        <!-- LEFT COLUMN (examples) -->
+        <div class="column">
+          <div class="table-card">
+            <div class="table-header">
+              <h3>Top Selling Products Sales</h3>
+              <div class="table-controls">
+                <label>Show
+                  <select>
+                    <option>10</option><option>25</option><option>50</option>
+                  </select> entries
+                </label>
+                <label>Search:
+                  <input type="text" placeholder=""/>
+                </label>
+              </div>
+            </div>
+            <table>
+              <thead>
+                <tr><th>#</th><th>Product</th><th>Price</th><th>Orders</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>121</td><td>MOTORCRAFT FILTER</td><td>15,000 IQD</td><td>1.00</td></tr>
+                <tr><td>122</td><td>UFI FILTER</td><td>15,000 IQD</td><td>1.00</td></tr>
+              </tbody>
+            </table>
+            <div class="table-footer">
+              <span>Showing 121 to 122 of 122 entries</span>
+              <div class="pager">
+                <button class="btn" disabled>Previous</button>
+                <button class="btn">Next</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="table-card">
+            <div class="table-header">
+              <h3>New Clients</h3>
+              <div class="table-controls">
+                <label>Show
+                  <select>
+                    <option>10</option><option>25</option><option>50</option>
+                  </select> entries
+                </label>
+                <label>Search:
+                  <input type="text" placeholder=""/>
+                </label>
+              </div>
+            </div>
+            <table>
+              <thead>
+                <tr><th>#</th><th>Client</th><th>Points</th><th>Phone</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>RAV4 / 21 A 1045</td><td>15</td><td>07700001994</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN (the missing part) -->
+        <div class="column">
+          <!-- Top Selling Products Subscriptions -->
+          <div class="table-card">
+            <div class="table-header">
+              <h3>Top Selling Products Subscriptions</h3>
+              <div class="table-controls">
+                <label>Show
+                  <select>
+                    <option>10</option><option>25</option><option>50</option>
+                  </select> entries
+                </label>
+                <label>Search:
+                  <input type="text" placeholder=""/>
+                </label>
+              </div>
+            </div>
+
+            <table>
+              <thead>
+                <tr><th>#</th><th>Product</th><th>Price</th><th>Orders</th></tr>
+              </thead>
+              <tbody>
+                <tr class="empty-row">
+                  <td colspan="4">No data available in table</td>
+                </tr>
+              </tbody>
+            </table>
+
+            
+          <!-- Products Stock -->
+          <div class="table-card">
+            <div class="table-header">
+              <h3>Products Stock</h3>
+              <div class="table-controls">
+                <label>Show
+                  <select>
+                    <option>10</option><option>25</option><option>50</option>
+                  </select> entries
+                </label>
+                <label>Search:
+                  <input type="text" placeholder=""/>
+                </label>
+              </div>
+            </div>
+
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th><th>Product</th><th>Qty Available</th><th>Stock Alert</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Liqui Moly 0w8 Special Tech (21769)</td><td>20</td><td>0</td></tr>
+                <tr><td>2</td><td>Liqui Moly 0w20 Special tech (6739)</td><td>27.4</td><td>0</td></tr>
+                <tr><td>3</td><td>Liqui Moly 0w20 Top tech 6200 (20789)</td><td>20</td><td>0</td></tr>
+                <tr><td>4</td><td>Liqui Moly 0w20 Top tech 6600 (21411)</td><td>4.3</td><td>0</td></tr>
+                <tr><td>5</td><td>Liqui Moly 0w20 Molygen (21357)</td><td>-0.7</td><td>0</td></tr>
+                <tr><td>6</td><td>Liqui Moly 0w30 Top tech 4210 (21605)</td><td>20</td><td>0</td></tr>
+                <tr><td>7</td><td>Liqui moly 5w-20 special tec (20793)</td><td>46.7</td><td>0</td></tr>
+                <tr><td>8</td><td>Liqui moly 5w-20 Molygen</td><td>10.8</td><td>0</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+
